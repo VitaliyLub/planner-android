@@ -1,0 +1,9 @@
+{
+  "appId": "com.planner.app",
+  "appName": "Планировщик",
+  "webDir": "www",
+  "server": {
+    "url": "https://ВАШ-ЛОГИН.github.io/planner/",
+    "allowNavigation": ["*.github.io", "*.firebaseapp.com", "*.googleapis.com", "*.gstatic.com", "functions.yandexcloud.net"]
+  }
+}
